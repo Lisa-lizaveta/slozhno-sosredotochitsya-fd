@@ -102,7 +102,7 @@
 }
 
 .header__theme-menu-button:focus-visible {
-  border-block-end:  1px solid var(--menu-color);
+  border-block-end: 1px solid var(--menu-color);
   outline: none;
 }
 
@@ -259,6 +259,7 @@
     inset-block-start: 20px;
     inset-inline-end: 48px;
   }
+
   .header {
     padding: 20px 20px 40px;
   }
@@ -266,7 +267,7 @@
   .header__title {
     font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
   }
-  
+
   .header__theme-menu {
     justify-self: end;
     margin-block-start: 65px;
@@ -333,7 +334,7 @@
     grid-column: 2;
     grid-row: 2;
   }
-  
+
   .gallery__image_street {
     grid-column: 2 / 4;
     grid-row: 3;
