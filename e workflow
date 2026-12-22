@@ -1,0 +1,34 @@
+[1mdiff --git a/.github/workflows/tests.yml b/.github/workflows/tests.yml[m
+[1mindex 0de6d89..000f36b 100644[m
+[1m--- a/.github/workflows/tests.yml[m
+[1m+++ b/.github/workflows/tests.yml[m
+[36m@@ -1,12 +1,10 @@[m
+ name: Tests[m
+[31m-[m
+ on:[m
+   push:[m
+     branches:[m
+       - '**'[m
+     tags:[m
+       - '**'[m
+[31m-[m
+ jobs:[m
+   tests:[m
+     runs-on: ubuntu-latest[m
+[36m@@ -24,11 +22,11 @@[m [mjobs:[m
+           set -euo pipefail[m
+           target=.github/actions/test-project-action[m
+           GIT_CONFIG_GLOBAL=/dev/null GIT_CONFIG_NOSYSTEM=1 GIT_TERMINAL_PROMPT=0 GIT_ASKPASS=/usr/bin/false \[m
+[31m-            git -c credential.helper= -c http.extraHeader= clone --quiet \[m
+[31m-              --branch "$ACTION_REF" --single-branch --depth 1 \[m
+[31m-              https://git.sourcecraft.dev/practicum/test-project-action.git "$target"[m
+[32m+[m[32m          git -c credential.helper= -c http.extraHeader= clone --quiet \[m
+[32m+[m[32m            --branch "$ACTION_REF" --single-branch --depth 1 \[m
+[32m+[m[32m            https://git.sourcecraft.dev/practicum/test-project-action.git "$target"[m
+           echo "SourceCraft action commit: $(git -C "$target" rev-parse HEAD)"[m
+       - name: Tests[m
+         uses: ./.github/actions/test-project-action[m
+         with:[m
+[31m-          project: 'slozhno-sosredotochitsya-fd'[m
+[32m+[m[32m          project: 'slozhno-sosredotochitsya-fd'[m
+\ No newline at end of file[m
