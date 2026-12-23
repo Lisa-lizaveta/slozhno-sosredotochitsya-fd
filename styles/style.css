@@ -186,10 +186,6 @@
   color: var(--text-color);
 }
 
-.card__text + .card__subtitle {
-  margin-block-start: 10px;
-}
-
 .link {
   color: var(--text-color);
   text-decoration: none;
@@ -299,10 +295,6 @@
     margin-block-end: 80px;
   }
 
-  .section__what .section__cards {
-    grid-template-columns: 1fr 1fr;
-  }
-
   .gallery__grid {
     gap: 20px;
     grid-template-columns: repeat(3, 1fr);
@@ -337,6 +329,10 @@
     grid-column: 2 / 4;
     grid-row: 3;
   }
+
+  .footer__title {
+  font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  } 
 }
 
 @media (width >= 1024px) {
