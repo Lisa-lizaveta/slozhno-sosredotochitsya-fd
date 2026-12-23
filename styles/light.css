@@ -1,4 +1,5 @@
-:root.theme-light {
+:root.theme-light,
+body.theme-light {
   --bg-color: #FFF1F7;
   --bg-image: url('../images/cover-image-light.png');
   --text-color: #353430;
