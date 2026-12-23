@@ -60,7 +60,7 @@
 
 .header {
   display: grid;
-  grid-template-rows: 1fr min-content 1fr;
+  grid-template-rows: minmax(0, 1fr) min-content 1fr;
   grid-template-columns: 1fr;
   height: 100vh;
   min-block-size: 668px;
@@ -186,10 +186,6 @@
   color: var(--text-color);
 }
 
-.card__text + .card__subtitle {
-  margin-block-start: 10px;
-}
-
 .link {
   color: var(--text-color);
   text-decoration: none;
@@ -213,10 +209,8 @@
   font-size: 18px;
   font-weight: 700;
   line-height: 1.3;
-  display: block;
+  display: inline-block;
   margin-block-end: 20px;
-  margin-inline-end: -10px;
-  padding-inline-end: 10px;
 }
 
 .gallery__grid {
@@ -267,7 +261,7 @@
   }
 
   .header {
-    padding: 20px;
+    padding: 20px 20px 40px;
   }
 
   .header__title {
@@ -298,17 +292,8 @@
     margin-block-end: 80px;
   }
 
-  .section__why .section__cards {
-    grid-template-columns: 1fr 1fr;
-  }
-
   .section__what .section__cards {
     grid-template-columns: 1fr 1fr;
-  }
-
-  .gallery__title {
-    margin-inline-end: -20px;
-    padding-inline-end: 20px;
   }
 
   .gallery__grid {
@@ -358,12 +343,20 @@
   }
 
   .header__theme-menu {
-    justify-self: center;
+    justify-self: end;
     margin-block-start: 0;
   }
 
   .header__theme-menu-list {
     flex-direction: row;
+  }
+
+  .section__what {
+    grid-template-columns: 1fr;
+  }
+
+  .section__what .section__title {
+    grid-column: 1 / -1;
   }
 
   .section__what .section__cards {
