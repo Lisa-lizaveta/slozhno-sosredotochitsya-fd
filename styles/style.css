@@ -274,7 +274,7 @@
 
   .header__theme-menu {
     justify-self: end;
-    margin-block-start: 40px;
+    margin-block-start: 65px;
   }
 
   .header__title-text {
@@ -294,14 +294,6 @@
     grid-template-columns: 1fr 2fr;
     align-items: start;
     margin-block-end: 80px;
-  }
-
-  .section__what {
-    grid-template-columns: 1fr;
-  }
-
-  .section__what .section__title {
-    grid-column: 1 / -1;
   }
 
   .section__what .section__cards {
