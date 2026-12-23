@@ -277,6 +277,9 @@
     margin-block-start: 65px;
   }
 
+  .header__theme-menu-list {
+    flex-direction: column;
+  }
   .header__title-text {
     display: inline;
   }
@@ -348,6 +351,10 @@
 
   .header__theme-menu-list {
     flex-direction: row;
+  }
+
+  .section__why .section__cards {
+    grid-template-columns: 1fr 1fr;
   }
 
   .section__what .section__cards {
