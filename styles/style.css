@@ -186,6 +186,10 @@
   color: var(--text-color);
 }
 
+.card__text + .card__subtitle {
+  margin-block-start: 10px;
+}
+
 .link {
   color: var(--text-color);
   text-decoration: none;
@@ -294,6 +298,18 @@
     margin-block-end: 80px;
   }
 
+  .section__what {
+  grid-template-columns: 1fr;
+  }
+
+  .section__what .section__title {
+    grid-column: 1 / -1;
+  }
+
+  .section__what .section__cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
   .gallery__title {
     margin-inline-end: -20px;
     padding-inline-end: 20px;
@@ -346,8 +362,8 @@
   }
 
   .header__theme-menu {
-    justify-self: center;
-    margin-block-start: 0;
+  justify-self: center;
+  margin-block-start: 0;
   }
 
   .header__theme-menu-list {
