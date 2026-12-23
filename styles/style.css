@@ -40,7 +40,7 @@
 .header__rec {
   position: absolute;
   inset-block-start: 10px;
-  inset-inline-end: 38px;
+  inset-inline-end: 48px;
   color: var(--accent-color);
   display: var(--rec-display);
 }
@@ -257,11 +257,11 @@
 
   .header__rec {
     inset-block-start: 20px;
-    inset-inline-end: 48px;
+    inset-inline-end: 68px;
   }
 
   .header {
-    padding: 20px 20px 40px;
+    padding: 20px;
   }
 
   .header__title {
@@ -290,6 +290,14 @@
     grid-template-columns: 1fr 2fr;
     align-items: start;
     margin-block-end: 80px;
+  }
+
+  .section__what {
+    grid-template-columns: 1fr;
+  }
+
+  .section__what .section__title {
+    grid-column: 1 / -1;
   }
 
   .section__what .section__cards {
@@ -343,7 +351,7 @@
   }
 
   .header__theme-menu {
-    justify-self: end;
+    justify-self: center;
     margin-block-start: 0;
   }
 
@@ -351,12 +359,16 @@
     flex-direction: row;
   }
 
+  .section__why .section__cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
   .section__what {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 2fr;
   }
 
   .section__what .section__title {
-    grid-column: 1 / -1;
+    grid-column: auto;
   }
 
   .section__what .section__cards {
